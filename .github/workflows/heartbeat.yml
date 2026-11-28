@@ -2,7 +2,7 @@ name: Heartbeat
 
 on:
   schedule:
-    - cron: "0 0  * * *"
+    - cron: "10 16  * * *"
   workflow_dispatch:
 
 jobs:
