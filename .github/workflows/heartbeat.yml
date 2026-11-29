@@ -24,4 +24,4 @@ jobs:
         run: python heartbeat.py
         env:
           SA_JSON: ${{ secrets.SA_JSON }}
-          SHEET_ID: ${{ secrets.SHEET_IDD }}
+          SHEET_ID: ${{ secrets.SHEET_I }}
