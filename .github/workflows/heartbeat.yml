@@ -2,7 +2,7 @@ name: Heartbeat
 
 on:
   schedule:
-    - cron: "20 16 * * *"
+    - cron: "0 0 * * *"
   workflow_dispatch:
 
 jobs:
@@ -24,4 +24,4 @@ jobs:
         run: python heartbeat.py
         env:
           SA_JSON: ${{ secrets.SA_JSON }}
-          SHEET_ID: ${{ secrets.SHEET_ID }}
+          SHEET_ID: ${{ secrets.SHEET_IDD }}
