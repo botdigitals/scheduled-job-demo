@@ -2,8 +2,8 @@ name: Heartbeat
 
 on:
   schedule:
-    - cron: "70 * * *"
-        timezone: "Asia/Karachi"
+    - cron: "35 7 * * *"
+      timezone: "Asia/Karachi"
   workflow_dispatch:
 
 jobs:
