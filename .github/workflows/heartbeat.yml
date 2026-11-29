@@ -2,12 +2,12 @@ name: Heartbeat
 
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "20 16 * * *"
   workflow_dispatch:
 
 jobs:
   beat:
-  runs-on: ubuntu-latest
+    runs-on: ubuntu-latest
     steps:
       - name: Get the code
         uses: actions/checkout@v7
